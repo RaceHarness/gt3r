@@ -1,0 +1,11 @@
+# material of gt3r_outline_model.obj; the textures are the first model's, two folders up. map_Kd may be changed to ../../gt3r_proof_chart.png or ../../gt3r_template_checker.png
+newmtl template_gt3r_island_paint
+Ka 1 1 1
+Kd 1 1 1
+Ks 0 0 0
+Ns 90
+Pr 0.6
+Pm 0
+d 1
+illum 1
+map_Kd ../../gt3r_island_paint.png
